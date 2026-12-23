@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050505">
+<title>LAPLACE</title>
+<link rel="icon" href="assets/seal.svg">
+<link rel="stylesheet" href="styles.css">
+<script defer src="story.js"></script>
+<script defer src="model.js"></script>
+<script defer src="sound.js"></script>
+<script defer src="loom.js"></script>
+<script defer src="traveler.js"></script>
+<script defer src="landmarks.js"></script>
+<script defer src="babel.js"></script>
+<script defer src="route.js"></script>
+<script defer src="devices.js"></script>
+<script defer src="app.js"></script>
+<link rel="stylesheet" href="cinema.css">
+</head>
+<body>
+<div id="world" aria-hidden="true"><video muted playsinline loop id="horses" poster="assets/horses.jpg" src="assets/horses.mp4"></video><canvas id="web"></canvas><div id="projection"></div></div>
+<header>
+ <button class="brand" data-act="home"><img src="assets/seal.svg" alt=""><span id="brand"></span></button>
+ <nav><button data-act="audio" id="audio"></button><button data-act="lang" id="lang"></button></nav>
+</header>
+<main id="stage" tabindex="-1"></main>
+<footer><button data-act="about" id="about"></button><div id="progress"></div><button id="journal" data-act="archive"></button></footer>
+<dialog id="drawer" aria-labelledby="panelTitle"></dialog>
+<div id="notice" role="status"></div>
+<noscript>Please enable JavaScript to enter Laplace.</noscript>
+</body>
+</html>
